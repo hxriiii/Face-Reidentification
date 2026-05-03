@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>reid-project</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <h2 class="sub-heading">THE INTERSECT OF</h2>
+            <h1 class="main-heading">VIDEO & PEOPLE</h1>
+            <p class="hero-text">
+                Extract people from any YouTube video in seconds. <br>
+                Just paste the link below and let our engine do the work.
+            </p>
+            <div class="input-group">
+                <input type="text" id="youtube-url" placeholder="Paste YouTube URL here..." />
+                <button id="extract-btn">EXTRACT </button>
+            </div>
+        </div>
+        <div class="torn-edge-bottom"></div>
+    </header>
+
+    <main class="content-section">
+        <div id="loading-state" class="hidden">
+            <div class="spinner"></div>
+            <p>Analyzing video frames...</p>
+        </div>
+
+        <div id="results-section" class="hidden">
+            <div id="profiles-view">
+                <h3 class="section-title">EXTRACTED PROFILES</h3>
+                <div class="faces-grid" id="main-faces-grid">
+                    <!-- Cards will be injected here -->
+                </div>
+            </div>
+            
+            <div id="details-view" class="hidden">
+                <div class="details-header">
+                    <button id="back-btn" class="back-btn">← Back to Profiles</button>
+                    <h3 class="section-title">ALL OCCURRENCES</h3>
+                </div>
+                <div class="faces-grid" id="occurrences-grid">
+                    <!-- Occurrence cards will be injected here -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 reid-project. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

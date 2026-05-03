@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+opencv-python
+yt-dlp
+pydantic
+deepface
+scikit-learn==1.3.2
+tf-keras
